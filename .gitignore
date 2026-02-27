@@ -1,0 +1,38 @@
+# --- Project Data & Assets ---
+data/
+temp/
+output/
+*.json
+*.csv
+
+# --- Kings Paper Works Generated Reports ---
+# Prevents any generated PDFs from being tracked
+Kings_Market_Intel_*.pdf
+Kings_Market_Intel_v*.pdf
+*.pdf
+
+# --- Python Environment ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.python-version
+
+# --- Scraper & Browser (Stealth) ---
+# Prevents site-specific session data from leaking
+.pytest_cache/
+.cache/
+tokens.json
+cookies.json
+.web_cache/
+.playwright/
+.selenium/
+
+# --- System & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
